@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.freebuff/
+*.pcap
+*.pcapng
+analysis_result.json
+validation_results.csv
+threshold_sweep_plot.png
