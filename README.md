@@ -11,7 +11,7 @@ statistical baseline detector and alert-to-incident correlation. There are
 against attack-specific ground-truth labels. Incident correlation groups
 related alerts without modifying the underlying alert records.
 
-![Architecture](docs/architecture.svg)
+![Architecture](docs/architecture.png)
 
 ![Dashboard overview](docs/dashboard-overview.png)
 
