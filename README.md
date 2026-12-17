@@ -19,6 +19,8 @@ related alerts without modifying the underlying alert records.
 
 ![Detection accuracy on synthetic traffic](docs/dashboard-results.png)
 
+*Precision and recall above are measured on generated traffic with injected ground truth, not on real networks.*
+
 ---
 
 ## Files
